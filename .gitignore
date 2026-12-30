@@ -1,0 +1,8 @@
+build/
+new-build/
+new-data/
+*.sqlite*
+__pycache__/
+.venv/
+.ruff_cache/
+.DS_Store
